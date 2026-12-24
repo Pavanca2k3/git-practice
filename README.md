@@ -1,3 +1,3 @@
 # Git Practice
 
-Git is a powerful version control tool.
+Git helps developers collaborate efficiently.
