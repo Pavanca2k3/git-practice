@@ -1,3 +1,3 @@
 # Git Practice
 
-Git is important for DevOps automation.
+Git is useful for software development and DevOps automation.
