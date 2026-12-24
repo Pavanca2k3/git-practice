@@ -1,5 +1,3 @@
 # Git Practice
 
-Learning Git commands using VS Code.
-Git helps developers track changes in source code.
-Practicing Git staging.
+Git is a powerful version control tool.
