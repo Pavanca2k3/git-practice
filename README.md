@@ -1,3 +1,3 @@
 # Git Practice
 
-Git helps developers collaborate efficiently.
+Git is important for DevOps automation.
